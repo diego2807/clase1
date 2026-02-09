@@ -1,2 +1,4 @@
 Hola a todoseste
 este es un trabajo del dia 09/02/2026 y ya eso es todo
+ahora este trabajo del dia de hoy trata de explicarnos por lo que veo git desde cmd
+es una actividad diferente a todo lo anterior...diria yo y eso creeria que es todo.
